@@ -1,0 +1,23 @@
+.cartaoDestaque {
+    background-color: pink;
+    display: flex;
+    padding: 15px;
+    gap: 15px;
+    border-radius: 15px;
+
+    .imagem{
+        width: 620px;
+        height: 260px;
+        background-color: chocolate;
+        border-radius: 12px;
+        img {
+            width: 620px;
+            height: 260px;
+        }
+    }
+    
+    .direita {
+        order: 1;
+    }
+}
+
